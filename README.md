@@ -39,7 +39,7 @@ Este projeto simula esse cenário na **Nexus Serviços Corporativos**, empresa f
 | 3 | Modelagem e consultas analíticas | Concluída |
 | 4 | Indicadores operacionais | Concluída |
 | 5 | Dashboard gerencial | Concluída |
-| 6 | Automação de relatórios | Pendente |
+| 6 | Automação de relatórios | Concluída |
 | 7 | Camada de inteligência artificial | Pendente |
 
 ## Dashboard
@@ -57,6 +57,7 @@ Painel gerencial em três páginas: visão geral de SLA, semáforo por departame
 - [Qualidade e tratamento dos dados](docs/qualidade-de-dados.md)
 - [Modelagem e consultas analíticas](docs/modelagem-e-consultas.md)
 - [Dashboard gerencial](docs/dashboard.md)
+- [Automação de relatórios](docs/automacao.md)
 
 ## Como executar
 
@@ -66,7 +67,10 @@ cd operational-intelligence
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+python -m src.pipeline
 ```
+
+O pipeline gera a base, trata os dados, calcula os indicadores e escreve o relatório em `reports/relatorio_gerencial.md`.
 
 ## Convenções
 
