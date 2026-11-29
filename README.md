@@ -71,11 +71,17 @@ pip install -r requirements.txt
 python -m src.pipeline
 ```
 
-Para gerar os insights com IA, defina a chave e rode:
+Para gerar os insights com IA, há dois caminhos, descritos em [docs/camada-ia.md](docs/camada-ia.md):
 
 ```bash
 export ANTHROPIC_API_KEY="sua-chave"
 python -m src.gerar_insights
+```
+
+ou, sem chave, colando a resposta de um chat em `reports/insights_ia.md` e verificando:
+
+```bash
+python -m src.verificar_insights --modelo "nome do modelo usado"
 ```
 
 O pipeline gera a base, trata os dados, calcula os indicadores e escreve o relatório em `reports/relatorio_gerencial.md`.
