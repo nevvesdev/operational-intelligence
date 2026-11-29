@@ -40,7 +40,7 @@ Este projeto simula esse cenário na **Nexus Serviços Corporativos**, empresa f
 | 4 | Indicadores operacionais | Concluída |
 | 5 | Dashboard gerencial | Concluída |
 | 6 | Automação de relatórios | Concluída |
-| 7 | Camada de inteligência artificial | Pendente |
+| 7 | Camada de inteligência artificial | Concluída |
 
 ## Dashboard
 
@@ -58,6 +58,7 @@ Painel gerencial em três páginas: visão geral de SLA, semáforo por departame
 - [Modelagem e consultas analíticas](docs/modelagem-e-consultas.md)
 - [Dashboard gerencial](docs/dashboard.md)
 - [Automação de relatórios](docs/automacao.md)
+- [Camada de inteligência artificial](docs/camada-ia.md)
 
 ## Como executar
 
@@ -68,6 +69,13 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python -m src.pipeline
+```
+
+Para gerar os insights com IA, defina a chave e rode:
+
+```bash
+export ANTHROPIC_API_KEY="sua-chave"
+python -m src.gerar_insights
 ```
 
 O pipeline gera a base, trata os dados, calcula os indicadores e escreve o relatório em `reports/relatorio_gerencial.md`.
