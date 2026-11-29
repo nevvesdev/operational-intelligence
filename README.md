@@ -86,6 +86,10 @@ python -m src.verificar_insights --modelo "nome do modelo usado"
 
 O pipeline gera a base, trata os dados, calcula os indicadores e escreve o relatório em `reports/relatorio_gerencial.md`.
 
+## Amostra de dados
+
+A pasta [data/sample](data/sample) traz 200 registros da base bruta, com as imperfeições originais (duplicatas, grafias variadas, datas inconsistentes), para consulta sem executar o gerador. O arquivo usa `;` como separador e UTF-8.
+
 ## Convenções
 
 - Commits semânticos, de uma linha, em português.
