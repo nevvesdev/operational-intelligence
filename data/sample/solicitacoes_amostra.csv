@@ -1,0 +1,201 @@
+﻿id_solicitacao;data_abertura;data_conclusao;departamento;tipo_solicitacao;prioridade;status;solicitante;responsavel;sla_horas;prazo_horas;data_limite;canal_abertura;observacao
+SOL-000094;2025-12-04 13:58:00;2025-12-07 04:37:07;Financeiro;Ajuste de faturamento;Média;Concluída;USR-0003;ANL-006;72;72,0;2025-12-07 13:58:00;Sistema;
+SOL-000102;2025-12-04 17:31:00;2025-12-05 00:38:40;Operações;Registro de pesagem;Baixa;Concluída;USR-0083;ANL-016;8;10,0;2025-12-05 03:31:00;Sistema;
+SOL-000234;2025-12-11 18:01:00;2025-12-17 05:42:44;Gestão de Ativos;Baixa de ativo;Média;Concluída;USR-0254;ANL-037;168;168,0;2025-12-18 18:01:00;Planilha;
+SOL-000240;2025-12-12 08:59:00;2025-12-12 18:38:27;Financeiro;Emissão de nota fiscal;Baixa;Concluída;USR-0006;ANL-002;24;30,0;2025-12-13 14:59:00;Telefone;
+SOL-000316;2025-12-17 09:00:00;;Administrativo;Contrato e documentos;Média;Cancelada;USR-0163;ANL-029;120;120,0;2025-12-22 09:00:00;Planilha;
+SOL-000319;2025-12-17 09:49:00;2025-12-18 14:29:15;Administrativo;Solicitação de material;Crítica;Concluída;USR-0200;ANL-025;72;36,0;2025-12-18 21:49:00;Planilha;
+SOL-000320;2025-12-17 10:20:00;2025-12-18 21:55:15;Financeiro;Ajuste de faturamento;Alta;Concluída;USR-0028;ANL-006;72;54,0;2025-12-19 16:20:00;Sistema;
+SOL-000430;2025-12-24 13:47:00;2025-12-24 17:33:18;Operações;Registro de pesagem;Alta;Concluída;USR-0098;ANL-015;8;6,0;2025-12-24 19:47:00;E-mail;
+SOL-000454;2025-12-25 13:26:00;2025-12-25 21:02:41;Financeiro;Emissão de nota fiscal;Média;Concluída;USR-0023;ANL-002;24;24,0;2025-12-26 13:26:00;Planilha;
+SOL-000466;2025-12-25 17:25:00;2025-12-29 00:22:57;Gestão de Ativos;Baixa de ativo;Alta;Concluída;USR-0245;ANL-042;168;126,0;2025-12-30 23:25:00;Planilha;
+SOL-000519;2025-12-29 14:58:00;2025-12-29 16:53:05;Tecnologia;Acesso a sistema;Crítica;Concluída;USR-0231;ANL-032;8;4,0;2025-12-29 18:58:00;Sistema;
+SOL-000534;2025-12-30 12:29:00;2025-12-31 07:51:44;Financeiro;Conciliação de pagamento;Média;Concluída;USR-0035;ANL-003;48;48,0;2026-01-01 12:29:00;Sistema;
+SOL-000555;2025-12-31 08:15:00;2025-12-31 16:40:53;Logística;Roteirização;Alta;Concluída;USR-0140;ANL-023;48;36,0;2026-01-01 20:15:00;E-mail;
+SOL-000587;2025-12-31 18:46:00;2026-01-02 17:18:53;Operações;Revisão de procedimento;Baixa;Concluída;USR-0086;ANL-014;120;150,0;2026-01-07 00:46:00;E-mail;
+SOL-000707;2026-01-07 17:45:00;2026-01-09 05:35:22;Operações;Correção de apontamento;Média;Concluída;USR-0091;ANL-015;24;24,0;2026-01-08 17:45:00;Planilha;
+SOL-000738;2026-01-09 09:50:00;2026-01-29 07:34:00;Gestão de Ativos;Baixa de ativo;Baixa;Concluída;USR-0249;ANL-040;168;210,0;2026-01-18 03:50:00;Sistema;Documento anexado incompleto
+SOL-000880;2026-01-19 13:06:00;2026-01-20 08:33:12;Operações;Liberação de carga;Alta;Concluída;USR-0090;ANL-013;12;9,0;2026-01-19 22:06:00;E-mail;
+SOL-000971;2026-01-22 16:44:00;;Administrativo;Solicitação de material;Média;Em andamento;USR-0175;ANL-030;72;72,0;2026-01-25 16:44:00;Sistema;
+SOL-001045;2026-01-27 16:30:00;2026-02-09 22:47:32;Gestão de Ativos;Manutenção preventiva;Baixa;Concluída;USR-0259;ANL-041;120;150,0;2026-02-02 22:30:00;Sistema;
+SOL-001054;2026-01-27 18:23:00;2026-01-27 22:23:03;Tecnologia;Incidente em sistema;Alta;Concluída;USR-0235;ANL-035;12;9,0;2026-01-28 03:23:00;Sistema;
+SOL-001104;2026-01-29 18:15:00;2026-01-30 00:00:51;Operações;Registro de pesagem;Média;Concluída;USR-0091;ANL-015;8;8,0;2026-01-30 02:15:00;E-mail;
+SOL-001222;2026-02-05 13:16:00;2026-02-06 00:43:15;Tecnologia;Acesso a sistema;Média;Aguardando terceiros;USR-0208;ANL-031;8;8,0;2026-02-05 21:16:00;E-mail;Reaberta a pedido do solicitante
+SOL-001282;2026-02-10 13:41:00;2026-02-18 17:23:06;Administrativo;Contrato e documentos;Média;Concluída;USR-0178;ANL-030;120;120,0;2026-02-15 13:41:00;Sistema;
+SOL-001288;2026-02-10 17:44:00;2026-02-10 22:40:49;Financeiro;Emissão de nota fiscal;Alta;Concluída;USR-0015;ANL-006;24;18,0;2026-02-11 11:44:00;E-mail;
+SOL-001316;2026-02-12 08:58:00;2026-02-12 12:21:32;Operações;Liberação de carga;Média;Concluída;USR-0092;ANL-013;12;12,0;2026-02-12 20:58:00;Sistema;
+SOL-001401;2026-02-16 17:08:00;2026-02-17 12:03:08;Gestão de Ativos;Manutenção corretiva;Baixa;Concluída;USR-0253;ANL-040;48;60,0;2026-02-19 05:08:00;Sistema;
+SOL-001413;2026-02-17 10:28:00;2026-02-18 07:23:54;Suprimentos;Pedido de compra;Média;Concluída;USR-0054;ANL-008;48;48,0;2026-02-19 10:28:00;E-mail;
+SOL-001422;2026-02-17 14:57:00;2026-02-20 02:12:36;Suprimentos;Cadastro de fornecedor;Baixa;Concluída;USR-0078;ANL-009;96;120,0;2026-02-22 14:57:00;Sistema;
+SOL-001431;2026-02-17 18:04:00;2026-02-18 23:32:24;Financeiro;Ajuste de faturamento;Média;Concluída;USR-0029;ANL-001;72;72,0;2026-02-20 18:04:00;Sistema;
+SOL-001502;2026-02-21 12:34:00;2026-02-22 16:44:08;Operações;Correção de apontamento;Média;Concluída;USR-0081;ANL-013;24;24,0;2026-02-22 12:34:00;Sistema;
+SOL-001560;2026-02-24 15:27:00;2026-02-24 17:44:17;Operações;Registro de pesagem;Média;Concluída;USR-0081;ANL-017;8;8,0;2026-02-24 23:27:00;Planilha;
+SOL-001562;2026-02-24 15:45:00;2026-03-01 03:07:38;Logística;Devolução de mercadoria;Alta;Concluída;USR-0130;ANL-023;96;72,0;2026-02-27 15:45:00;Telefone;
+SOL-001692;2026-03-03 07:59:00;2026-03-03 13:50:11;Tecnologia;Extração de relatório;Alta;Concluída;USR-0229;ANL-033;48;36,0;2026-03-04 19:59:00;Telefone;
+SOL-001784;2026-03-06 10:04:00;2026-03-06 11:56:04;Operações;Registro de pesagem;Crítica;Concluída;USR-0113;ANL-016;8;4,0;2026-03-06 14:04:00;Sistema;Documento anexado incompleto
+SOL-001821;2026-03-09 08:37:00;2026-03-09 13:52:41;Suprimentos;Reposição de estoque;Média;Concluída;USR-0065;ANL-012;24;24,0;2026-03-10 08:37:00;Telefone;Dependência de fornecedor externo
+SOL-001840;2026-03-09 15:33:00;2026-03-10 08:20:28;Suprimentos;Reposição de estoque;Média;Concluída;USR-0056;ANL-010;24;24,0;2026-03-10 15:33:00;Planilha;
+SOL-001871;2026-03-10 15:43:00;2026-03-11 04:00:41;Suprimentos;Reposição de estoque;Média;Concluída;USR-0049;ANL-008;24;24,0;2026-03-11 15:43:00;E-mail;
+SOL-001883;2026-03-11 08:41:00;2026-03-11 23:09:08;Logística;Roteirização;Média;Concluída;USR-0160;ANL-021;48;48,0;2026-03-13 08:41:00;Planilha;
+SOL-001916;2026-03-12 11:13:00;2026-03-12 17:57:23;Tecnologia;Incidente em sistema;Alta;Concluída;USR-0206;ANL-032;12;9,0;2026-03-12 20:13:00;Sistema;
+SOL-001946;2026-03-13 12:40:00;;Operações;Registro de pesagem;Baixa;Cancelada;USR-0099;ANL-016;8;10,0;2026-03-13 22:40:00;Sistema;
+SOL-002007;2026-03-18 09:17:00;2026-03-18 11:02:27;Tecnologia;Acesso a sistema;Baixa;Concluída;USR-0222;ANL-031;8;10,0;2026-03-18 19:17:00;E-mail;
+SOL-002023;2026-03-18 12:13:00;2026-03-20 04:07:06;Operações;Liberação de carga;Média;Concluída;USR-0097;ANL-018;12;12,0;2026-03-19 00:13:00;Planilha;
+SOL-002025;2026-03-18 12:23:00;2026-03-19 00:45:52;Logística;Roteirização;Média;Concluída;USR-0129;ANL-022;48;48,0;2026-03-20 12:23:00;Sistema;Dependência de fornecedor externo
+SOL-002037;2026-03-18 16:30:00;2026-03-22 14:56:52;Administrativo;Solicitação de material;Alta;Concluída;USR-0189;ANL-026;72;54,0;2026-03-20 22:30:00;E-mail;
+SOL-002058;2026-03-19 14:04:00;2026-03-19 21:52:50;Operações;Liberação de carga;Média;Concluída;USR-0100;ANL-016;12;12,0;2026-03-20 02:04:00;Sistema;Urgência informada por telefone
+SOL-002179;2026-03-26 14:25:00;2026-04-01 04:15:50;Administrativo;Solicitação de material;Média;Concluída;USR-0167;ANL-029;72;72,0;2026-03-29 14:25:00;Sistema;
+SOL-002228;2026-03-28 12:55:00;2026-03-31 03:41:42;Operações;Correção de apontamento;Baixa;Concluída;USR-0117;ANL-015;24;30,0;2026-03-29 18:55:00;Sistema;
+SOL-002230;2026-03-28 18:26:00;2026-03-29 05:43:56;Logística;Agendamento de transporte;Baixa;Concluída;USR-0152;ANL-022;24;30,0;2026-03-30 00:26:00;Telefone;
+SOL-002302;2026-04-01 08:20:00;2026-04-02 11:09:58;Tecnologia;Extração de relatório;Baixa;Concluída;USR-0207;ANL-034;48;60,0;2026-04-03 20:20:00;Planilha;
+SOL-002320;2026-04-01 14:27:00;2026-04-01 18:38:53;Operações;Registro de pesagem;Alta;Concluída;USR-0089;ANL-014;8;6,0;2026-04-01 20:27:00;Sistema;Reaberta a pedido do solicitante
+SOL-002358;2026-04-03 09:27:00;2026-04-05 03:38:57;Financeiro;Ajuste de faturamento;Baixa;Concluída;USR-0033;ANL-002;72;90,0;2026-04-07 03:27:00;E-mail;
+SOL-002437;2026-04-07 15:11:00;2026-04-07 20:02:50;Operações;Correção de apontamento;Crítica;Concluída;USR-0120;ANL-013;24;12,0;2026-04-08 03:11:00;Sistema;Reaberta a pedido do solicitante
+SOL-002446;2026-04-07 17:59:00;2026-04-10 02:54:15;Logística;Devolução de mercadoria;Média;Concluída;USR-0126;ANL-020;96;96,0;2026-04-11 17:59:00;Sistema;
+SOL-002447;2026-04-07 18:57:00;2026-04-08 11:28:15;Adm;Solicitação de material;Alta;Concluída;USR-0187;ANL-030;72;54,0;2026-04-10 00:57:00;E-mail;
+SOL-002471;2026-04-08 13:41:00;;Suprimentos;Reposição de estoque;Média;Em andamento;USR-0056;ANL-008;24;24,0;2026-04-09 13:41:00;E-mail;
+SOL-002474;2026-04-08 14:53:00;2026-04-10 05:28:47;Suprimentos;Pedido de compra;Média;Concluída;USR-0077;ANL-009;48;48,0;2026-04-10 14:53:00;Planilha;
+SOL-002479;2026-04-08 17:25:00;2026-04-08 23:04:16;Operações;Registro de pesagem;Média;Concluída;USR-0089;ANL-018;8;8,0;2026-04-09 01:25:00;E-mail;
+SOL-002488;2026-04-09 11:09:00;2026-04-12 23:14:18;Suprimentos;Cotação de fornecedor;Alta;Concluída;USR-0052;ANL-010;72;54,0;2026-04-11 17:09:00;Telefone;
+SOL-002535;2026-04-12 07:37:00;2026-04-13 15:42:36;Tecnologia;Extração de relatório;Média;Concluída;USR-0240;ANL-033;48;48,0;2026-04-14 07:37:00;Sistema;
+SOL-002587;2026-04-14 16:47:00;2026-04-15 07:14:24;Tecnologia;Acesso a sistema;Baixa;Concluída;USR-0206;ANL-032;8;10,0;2026-04-15 02:47:00;Sistema;
+SOL-002599;2026-04-15 11:54:00;2026-04-19 12:08:26;Administrativo;Solicitação de material;Baixa;Concluída;USR-0193;ANL-027;72;90,0;2026-04-19 05:54:00;Sistema;
+SOL-002719;2026-04-21 12:23:00;2026-04-28 22:28:09;Tecnologia;Nova funcionalidade;Baixa;Concluída;USR-0229;ANL-033;240;300,0;2026-05-04 00:23:00;Sistema;
+SOL-002752;2026-04-22 13:38:00;2026-04-23 09:50:47;Financeiro;Emissão de nota fiscal;Média;Concluída;USR-0008;ANL-006;24;24,0;2026-04-23 13:38:00;Sistema;
+SOL-002826;2026-04-27 08:01:00;2026-04-27 16:21:07;Logística;Agendamento de transporte;Média;Concluída;USR-0130;ANL-021;24;24,0;2026-04-28 08:01:00;E-mail;Aguardando aprovação do gestor
+SOL-002852;2026-04-28 09:51:00;;Financeiro;Emissão de nota fiscal;Média;Em andamento;USR-0034;ANL-005;24;24,0;2026-04-29 09:51:00;Sistema;
+SOL-002861;2026-04-28 12:27:00;;Logística;Ocorrência de entrega;Alta;Cancelada;USR-0125;ANL-022;12;9,0;2026-04-28 21:27:00;Telefone;
+SOL-002865;2026-04-28 13:37:00;2026-04-29 00:05:36;Suprimentos;Reposição de estoque;Média;Concluída;USR-0042;ANL-007;24;24,0;2026-04-29 13:37:00;E-mail;
+SOL-002904;2026-04-29 16:53:00;2026-04-29 20:17:55;Operações;Registro de pesagem;Média;Concluída;USR-0116;ANL-018;8;8,0;2026-04-30 00:53:00;;
+SOL-002930;2026-04-30 16:05:00;;Financeiro;Conciliação de pagamento;Baixa;Cancelada;USR-0022;ANL-005;48;60,0;2026-05-03 04:05:00;Sistema;
+SOL-002940;2026-05-01 09:14:00;2026-05-11 16:03:08;Gestão de Ativos;Manutenção preventiva;Média;Concluída;USR-0264;ANL-038;120;120,0;2026-05-06 09:14:00;E-mail;
+SOL-002967;2026-05-02 11:29:00;2026-05-02 23:24:01;Suprimentos;Pedido de compra;Crítica;Concluída;USR-0057;ANL-009;48;24,0;2026-05-03 11:29:00;Planilha;
+SOL-002997;2026-05-05 08:02:00;2026-05-06 02:43:52;Logística;Ocorrência de entrega;;Concluída;USR-0153;ANL-021;12;12,0;2026-05-05 20:02:00;Sistema;
+SOL-003001;2026-05-05 08:43:00;2026-05-05 10:43:53;Tecnologia;Acesso a sistema;Crítica;Concluída;USR-0225;ANL-035;8;4,0;2026-05-05 12:43:00;E-mail;
+SOL-003007;2026-05-05 10:37:00;2026-05-05 16:13:05;Suprimentos;Reposição de estoque;Crítica;Concluída;USR-0073;ANL-011;24;12,0;2026-05-05 22:37:00;Planilha;
+SOL-003051;2026-05-06 14:37:00;2026-05-10 18:45:29;Administrativo;Solicitação de material;Média;Concluída;USR-0167;ANL-026;72;72,0;2026-05-09 14:37:00;E-mail;
+SOL-003160;2026-05-12 12:50:00;;Logística;Agendamento de transporte;Alta;Em andamento;USR-0145;ANL-019;24;18,0;2026-05-13 06:50:00;Sistema;Solicitação encaminhada a outra área
+SOL-003166;2026-05-12 14:39:00;2026-05-13 22:22:55;Financeiro;Conciliação de pagamento;Baixa;Concluída;USR-0039;ANL-004;48;60,0;2026-05-15 02:39:00;Sistema;
+SOL-003186;2026-05-13 08:58:00;2026-05-14 19:24:46;Administrativo;Solicitação de material;Média;Concluída;USR-0174;ANL-026;72;72,0;2026-05-16 08:58:00;Sistema;
+SOL-003188;2026-05-13 09:10:00;2026-05-14 04:41:29;Suprimentos;Pedido_de_compra;Média;Concluída;USR-0047;ANL-007;48;48,0;2026-05-15 09:10:00;Sistema;
+SOL-003258;2026-05-15 13:58:00;2026-05-16 11:12:28;Suprimentos;Pedido de compra;Alta;Concluída;USR-0080;ANL-012;48;36,0;2026-05-17 01:58:00;Sistema;
+SOL-003283;2026-05-18 10:35:00;2026-05-19 08:17:29;Financeiro;Ajuste de faturamento;Média;Concluída;USR-0024;ANL-006;72;72,0;2026-05-21 10:35:00;Planilha;
+SOL-003334;2026-05-19 14:30:00;2026-05-20 22:57:46; Logística;Roteirização;Média;Concluída;USR-0123;ANL-023;48;48,0;2026-05-21 14:30:00;E-mail;
+SOL-003353;2026-05-20 09:45:00;2026-05-20 13:38:50;Operações;Registro de pesagem;Média;Concluída;USR-0106;ANL-014;8;8,0;2026-05-20 17:45:00;Sistema;
+SOL-003407;2026-05-22 12:09:00;2026-05-29 21:59:43;Suprimentos;Cotação de fornecedor;Média;Concluída;USR-0043;ANL-010;72;72,0;2026-05-25 12:09:00;Sistema;Dependência de fornecedor externo
+SOL-003485;2026-05-26 11:41:00;2026-06-02 23:35:45;Tecnologia;Nova funcionalidade;Média;Concluída;USR-0214;ANL-034;240;240,0;2026-06-05 11:41:00;Telefone;
+SOL-003553;2026-05-27 17:03:00;2026-05-27 19:05:25;Tecnologia;Incidente em sistema;Alta;Concluída;USR-0229;ANL-034;12;9,0;2026-05-28 02:03:00;Planilha;
+SOL-003591;2026-05-29 10:36:00;2026-05-29 12:33:14;Logística;Ocorrência de entrega;Alta;Concluída;USR-0153;ANL-022;12;9,0;2026-05-29 19:36:00;Sistema;
+SOL-003667;2026-06-02 08:44:00;2026-06-02 14:54:47;Tecnologia;Incidente em sistema;Crítica;Concluída;USR-0222;ANL-035;12;6,0;2026-06-02 14:44:00;Sistema;
+SOL-003686;2026-06-02 17:22:00;2026-06-03 23:48:03;Operações;Correção de apontamento;Alta;Concluída;USR-0106;ANL-016;24;18,0;2026-06-03 11:22:00;Sistema;
+SOL-003722;2026-06-04 07:39:00;2026-06-09 09:01:24;Gestão de Ativos;Baixa de ativo;Baixa;Concluída;USR-0256;ANL-038;168;210,0;2026-06-13 01:39:00;E-mail;
+SOL-003750;2026-06-04 14:51:00;2026-06-06 14:35:54;Gestão de Ativos;Manutenção preventiva;Alta;Concluída;USR-0246;ANL-038;120;90,0;2026-06-08 08:51:00;Telefone;
+SOL-003756;2026-06-04 15:46:00;2026-06-04 21:20:51;Operações;Registro de pesagem;Baixa;Concluída;USR-0109;ANL-014;8;10,0;2026-06-05 01:46:00;E-mail;
+SOL-003878;2026-06-11 07:18:00;2026-06-15 21:08:31;Financeiro;Conciliação de pagamento;Média;Concluída;USR-0007;ANL-004;48;48,0;2026-06-13 07:18:00;Telefone;
+SOL-003899;2026-06-11 13:01:00;2026-06-11 22:26:22;Administrativo;Solicitação de material;Alta;Concluída;USR-0192;ANL-027;72;54,0;2026-06-13 19:01:00;Planilha;
+SOL-003915;2026-06-11 16:29:00;2026-06-13 19:58:44;Administrativo;Solicitação de material;Média;Concluída;USR-0180;ANL-029;72;72,0;2026-06-14 16:29:00;E-mail;
+SOL-004004;2026-06-16 14:05:00;2026-06-17 15:59:04;Logística;Agendamento de transporte;Média;Concluída;USR-0160;ANL-021;24;24,0;2026-06-17 14:05:00;Planilha;
+SOL-004005;2026-06-16 14:38:00;; Financeiro;Emissão de nota fiscal;Baixa;Cancelada;USR-0004;ANL-006;24;30,0;2026-06-17 20:38:00;Sistema;Dependência de fornecedor externo
+SOL-004048;2026-06-17 17:40:00;2026-06-23 07:01:21;Administrativo;Solicitação de material;Média;Concluída;USR-0178;ANL-025;72;72,0;2026-06-20 17:40:00;Sistema;
+SOL-004057;2026-06-18 11:55:00;2026-06-19 02:40:36;Logística;Agendamento de transporte;Média;Concluída;USR-0133;ANL-021;24;24,0;2026-06-19 11:55:00;Telefone;
+SOL-004061;2026-06-18 14:56:00;2026-06-20 07:04:45;Administrativo;Solicitação de material;Média;Concluída;USR-0167;ANL-025;72;72,0;2026-06-21 14:56:00;Planilha;
+SOL-004120;2026-06-22 12:22:00;2026-06-22 15:05:36;Operações;Liberação de carga;Alta;Concluída;USR-0082;ANL-016;12;9,0;2026-06-22 21:22:00;Telefone;
+SOL-004130;2026-06-22 14:49:00;2026-06-23 20:07:05;Suprimentos;Pedido de compra;Média;Concluída;USR-0060;ANL-011;48;48,0;2026-06-24 14:49:00;E-mail;
+SOL-004162;2026-06-23 15:23:00;2026-06-23 17:56:28;Logística;Agendamento de transporte;Crítica;Concluída;USR-0153;ANL-023;24;12,0;2026-06-24 03:23:00;Sistema;
+SOL-004185;2026-06-24 12:51:00;2026-06-25 09:56:30;Financeiro;Conciliação de pagamento;Média;Concluída;USR-0026;ANL-003;48;48,0;2026-06-26 12:51:00;Sistema;
+SOL-004255;2026-06-26 09:55:00;2026-06-28 02:53:17;Financeiro;Emissão de nota fiscal;Média;Concluída;USR-0009;ANL-003;24;24,0;2026-06-27 09:55:00;Sistema;
+SOL-004280;2026-06-29 07:14:00;2026-06-29 15:43:14;Suprimentos;Reposição de estoque;Média;Concluída;USR-0079;ANL-008;24;24,0;2026-06-30 07:14:00;Sistema;
+SOL-004311;2026-06-30 08:38:00;2026-07-02 08:10:50;Logística;Agendamento de transporte;Baixa;Concluída;USR-0160;ANL-020;24;30,0;2026-07-01 14:38:00;Sistema;
+SOL-004324;2026-06-30 11:20:00;2026-07-02 14:03:20;Financeiro;Ajuste de faturamento;Média;Concluída;USR-0011;ANL-005;72;72,0;2026-07-03 11:20:00;Planilha;
+SOL-004334;2026-06-30 13:35:00;2026-07-01 19:51:02;Financeiro;Emissão de nota fiscal;Média;Concluída;USR-0033;ANL-001;24;24,0;2026-07-01 13:35:00;Sistema;
+SOL-004335;2026-06-30 14:03:00;2026-07-07 00:34:39;Gestão de Ativos;Manutenção preventiva;Média;Concluída;USR-0258;ANL-042;120;120,0;2026-07-05 14:03:00;E-mail;
+SOL-004388;2026-07-02 09:13:00;2026-07-04 04:51:12;Operações;Correção de apontamento;Crítica;Concluída;USR-0096;ANL-015;24;12,0;2026-07-02 21:13:00;E-mail;
+SOL-004402;2026-07-02 14:41:00;2026-07-03 06:20:24;Logística;Agendamento de transporte;Baixa;Concluída;USR-0138;ANL-019;24;30,0;2026-07-03 20:41:00;E-mail;
+SOL-004421;2026-07-03 11:24:00;2026-07-04 23:07:55;Financeiro;Estorno;Alta;Concluída;USR-0019;ANL-001;96;72,0;2026-07-06 11:24:00;Planilha;
+SOL-004425;2026-07-03 13:54:00;2026-07-03 20:43:38;Logística;Ocorrência de entrega;Média;Concluída;USR-0126;ANL-019;12;12,0;2026-07-04 01:54:00;Planilha;
+SOL-004504;2026-07-07 17:25:00;2026-07-07 21:39:03;Operações;Registro de pesagem;Média;Concluída;USR-0110;ANL-014;8;8,0;2026-07-08 01:25:00;Planilha;
+SOL-004533;2026-07-08 13:15:00;2026-07-08 16:04:13;Tecnologia;Acesso a sistema;Alta;Concluída;USR-0208;ANL-034;8;6,0;2026-07-08 19:15:00;E-mail;Documento anexado incompleto
+SOL-004558;2026-07-09 09:53:00;2026-07-25 18:18:54;Gestão de Ativos;Manutenção preventiva;Média;Concluída;USR-0276;ANL-042;120;120,0;2026-07-14 09:53:00;Planilha;
+SOL-004568;2026-07-09 13:04:00;2026-07-09 17:38:46;Operações;Liberação de carga;Crítica;Concluída;USR-0082;ANL-013;12;6,0;2026-07-09 19:04:00;E-mail;
+SOL-004603;2026-07-10 13:14:00;2026-07-23 21:17:39;Gestão de Ativos;Manutenção preventiva;Baixa;Concluída;USR-0244;ANL-042;120;150,0;2026-07-16 19:14:00;Sistema;
+SOL-004620;2026-07-10 17:55:00;2026-07-11 08:42:43;Operações;Registro de pesagem;Média;Concluída;USR-0088;ANL-018;8;8,0;2026-07-11 01:55:00;Sistema;
+SOL-004661;2026-07-14 10:02:00;2026-07-16 13:33:45;Financeiro;Emissão de nota fiscal;Baixa;Concluída;USR-0035;ANL-005;24;30,0;2026-07-15 16:02:00;Planilha;
+SOL-004679;2026-07-14 16:39:00;2026-07-14 19:01:52;Operações;Registro de pesagem;Crítica;Concluída;USR-0097;ANL-017;8;4,0;2026-07-14 20:39:00;Sistema;
+SOL-004702;2026-07-15 12:16:00;2026-07-15 16:53:43;Operações;Registro de pesagem;Baixa;Concluída;USR-0089;ANL-016;8;10,0;2026-07-15 22:16:00;Sistema;
+SOL-004818;2026-07-21 11:13:00;2026-07-21 16:58:16;Operações;Registro de pesagem;Média;Concluída;USR-0115;ANL-013;8;8,0;2026-07-21 19:13:00;Planilha;
+SOL-004928;2026-07-24 16:32:00;2026-07-31 18:49:31;Tecnologia;Nova funcionalidade;Crítica;Concluída;USR-0201;ANL-036;240;120,0;2026-07-29 16:32:00;Sistema;
+SOL-004929;2026-07-24 16:42:00;2026-07-26 19:42:06;Administrativo;Solicitação de material;Média;Concluída;USR-0168;ANL-027;72;72,0;2026-07-27 16:42:00;Sistema;
+SOL-005020;2026-07-29 09:01:00;2026-07-29 14:26:34;Operações;Liberação de carga;Baixa;Concluída;USR-0103;ANL-015;12;15,0;2026-07-30 00:01:00;Sistema;
+SOL-005028;2026-07-29 11:36:00;2026-07-30 17:38:34;Suprimentos;Pedido de compra;Média;Concluída;USR-0060;ANL-012;48;48,0;2026-07-31 11:36:00;E-mail;
+SOL-005050;2026-07-29 17:48:00;2026-07-30 17:23:57;Logística;Roteirização;Alta;Concluída;USR-0137;ANL-019;48;36,0;2026-07-31 05:48:00;E-mail;Documento anexado incompleto
+SOL-005058;2026-07-30 09:38:00;2026-07-31 05:35:24;Suprimentos;Cotação de fornecedor;Média;Concluída;USR-0054;ANL-008;72;72,0;2026-08-02 09:38:00;Sistema;
+SOL-005133;2026-08-02 18:30:00;2026-08-03 23:15:35;Tecnologia;Extração de relatório;Alta;Concluída;USR-0209;ANL-033;48;36,0;2026-08-04 06:30:00;Sistema;
+SOL-005172;2026-08-04 10:30:00;2026-08-04 20:17:43;Operações;Correção de apontamento;Alta;Concluída;USR-0099;ANL-013;24;18,0;2026-08-05 04:30:00;Sistema;
+SOL-005203;2026-08-05 09:02:00;2026-08-05 17:14:08;Operações;Registro de pesagem;Alta;Concluída;USR-0083;ANL-015;8;6,0;2026-08-05 15:02:00;Sistema;
+SOL-005232;2026-08-06 08:52:00;2026-08-07 11:45:16;Operações;Registro de pesagem;Baixa;Concluída;USR-0095;ANL-015;8;10,0;2026-08-06 18:52:00;E-mail;Documento anexado incompleto
+SOL-005315;2026-08-10 10:50:00;2026-08-11 06:42:57;Operações;Correção de apontamento;Alta;Concluída;USR-0086;ANL-018;24;18,0;2026-08-11 04:50:00;Planilha;
+SOL-005345;2026-08-11 09:26:00;2026-08-11 19:57:00;Gestão de Ativos;Manutenção corretiva;Média;Concluída;USR-0254;ANL-038;48;48,0;2026-08-13 09:26:00;Planilha;Urgência informada por telefone
+SOL-005358;2026-08-11 13:54:00;;Operações;Revisão de procedimento;Média;Concluída;USR-0083;ANL-015;120;120,0;2026-08-16 13:54:00;Planilha;Dependência de fornecedor externo
+SOL-005363;2026-08-11 15:26:00;2026-08-13 02:30:40;Operações;Revisão de procedimento;Alta;Concluída;USR-0089;ANL-017;120;90,0;2026-08-15 09:26:00;Sistema;
+SOL-005504;2026-08-18 07:06:00;2026-08-19 19:23:00;Financeiro;Conciliação de pagamento;Média;Concluída;USR-0004;ANL-006;48;48,0;2026-08-20 07:06:00;Sistema;
+SOL-005547;2026-08-19 10:06:00;2026-08-19 16:52:17;Operações;Correção de apontamento;Média;Concluída;USR-0116;;24;24,0;2026-08-20 10:06:00;Sistema;
+SOL-005622;2026-08-21 12:34:00;;Suprimentos;Cotação de fornecedor;Alta;Concluída;USR-0044;ANL-012;72;54,0;2026-08-23 18:34:00;Sistema;
+SOL-005649;2026-08-24 10:37:00;2026-08-24 13:11:41;OPERAÇÕES;Registro de pesagem;Alta;Concluída;USR-0097;ANL-016;8;6,0;2026-08-24 16:37:00;Sistema;
+SOL-005664;2026-08-24 14:13:00;2026-08-27 21:51:06;Suprimentos;Pedido de compra;Média;Concluída;USR-0073;ANL-010;48;48,0;2026-08-26 14:13:00;Sistema;
+SOL-005672;2026-08-24 17:08:00;2026-08-25 16:18:25;Operações;Correção de apontamento;Crítica;Concluída;USR-0119;ANL-018;24;12,0;2026-08-25 05:08:00;E-mail;
+SOL-005685;2026-08-25 09:45:00;2026-08-30 02:54:13;Administrativo;Reembolso de despesa;Média;Concluída;USR-0180;ANL-025;96;96,0;2026-08-29 09:45:00;Planilha;
+SOL-005688;2026-08-25 10:01:00;2026-09-03 10:01:00;Administrativo;Solicitação de material;Alta;Concluída;USR-0196;ANL-030;72;54,0;2026-08-27 16:01:00;Sistema;
+SOL-005721;2026-08-26 08:16:00;2026-09-03 00:27:29;Administrativo;Solicitação de material;Baixa;Concluída;USR-0162;ANL-030;72;90,0;2026-08-30 02:16:00;Sistema;Dependência de fornecedor externo
+SOL-005747;2026-08-26 15:35:00;2026-08-28 03:58:59;Financeiro;Estorno;Média;Concluída;USR-0020;ANL-004;96;96,0;2026-08-30 15:35:00;E-mail;
+SOL-005790;2026-08-27 15:59:00;2026-08-28 08:11:49;Logística;Roteirização;Alta;Concluída;USR-0146;ANL-022;48;36,0;2026-08-29 03:59:00;Sistema;
+SOL-005791;2026-08-27 16:07:00;2026-08-28 07:28:38;Tecnologia;Extração de relatório;Alta;Concluída;USR-0207;ANL-034;48;36,0;2026-08-29 04:07:00;E-mail;Aguardando aprovação do gestor
+SOL-005813;2026-08-28 09:53:00;2026-08-28 16:22:16;Operações;Correção de apontamento;Média;Concluída;USR-0115;ANL-018;24;24,0;2026-08-29 09:53:00;E-mail;
+SOL-005826;2026-08-28 13:43:00;2026-08-30 11:51:33;Administrativo;Reembolso de despesa;Alta;Concluída;USR-0177;ANL-030;96;72,0;2026-08-31 13:43:00;E-mail;
+SOL-005851;2026-08-31 08:22:00;;Suprimentos;Reposição de estoque;Alta;Cancelada;USR-0078;ANL-012;24;18,0;2026-09-01 02:22:00;Sistema;
+SOL-005863;2026-08-31 10:01:00;2026-08-31 13:28:05;Logística;Agendamento de transporte;Alta;Concluída;USR-0153;ANL-022;24;18,0;2026-09-01 04:01:00;Sistema;
+SOL-005908;2026-09-01 09:43:00;2026-09-04 18:22:40;Gestão de Ativos;Manutenção preventiva;Média;Concluída;USR-0266;ANL-040;120;120,0;2026-09-06 09:43:00;E-mail;Aguardando aprovação do gestor
+SOL-006007;2026-09-04 09:11:00;2026-09-04 13:33:08;Suprimentos;Reposição de estoque;Média;Concluída;USR-0060;ANL-008;24;24,0;2026-09-05 09:11:00;Telefone;Solicitação encaminhada a outra área
+SOL-006054;2026-09-07 12:09:00;2026-09-08 22:49:48;Operações;Revisão de procedimento;Alta;Concluída;USR-0089;ANL-018;120;90,0;2026-09-11 06:09:00;E-mail;
+SOL-006065;2026-09-07 17:32:00;2026-09-10 17:44:19;Logística;Roteirização;Média;Concluída;USR-0122;ANL-024;48;48,0;2026-09-09 17:32:00;Sistema;
+SOL-006110;2026-09-09 09:46:00;2026-09-11 03:23:11;Suprimentos;Reposição de estoque;Média;Concluída;USR-0069;ANL-008;24;24,0;2026-09-10 09:46:00;E-mail;
+SOL-006112;2026-09-09 10:28:00;2026-09-09 13:48:39;Operações;Liberação de carga;Crítica;Concluída;USR-0095;ANL-014;12;6,0;2026-09-09 16:28:00;Sistema;
+SOL-006126;2026-09-09 13:11:00;2026-09-11 15:38:38;Financeiro;Estorno;Média;Concluída;USR-0013;ANL-003;96;96,0;2026-09-13 13:11:00;E-mail;
+SOL-006155;2026-09-10 13:16:00;2026-09-10 20:08:45;Operações;Correção de apontamento;Alta;Concluída;USR-0105;ANL-015;24;18,0;2026-09-11 07:16:00;E-mail;Documento anexado incompleto
+SOL-006164;2026-09-10 16:40:00;2026-09-12 14:55:19;Gestão de Ativos ;Manutenção preventiva;Média;Concluída;USR-0247;ANL-042;120;120,0;2026-09-15 16:40:00;Planilha;
+SOL-006303;2026-09-17 09:01:00;2026-09-19 17:31:30;Logística;Agendamento de transporte;Média;Concluída;USR-0124;ANL-023;24;24,0;2026-09-18 09:01:00;Telefone;
+SOL-006320;2026-09-17 14:12:00;2026-09-17 18:22:43;Operações;Liberação de carga;Alta;Concluída;USR-0085;ANL-014;12;9,0;2026-09-17 23:12:00;Sistema;
+SOL-006334;2026-09-18 08:05:00;2026-09-18 19:59:34;Financeiro;Conciliação de pagamento;Alta;Concluída;USR-0028;ANL-002;48;36,0;2026-09-19 20:05:00;Planilha;
+SOL-006352;2026-09-18 15:28:00;2026-09-21 13:37:54;Tecnologia;Extração de relatório;Média;Concluída;USR-0229;ANL-031;48;48,0;2026-09-20 15:28:00;E-mail;
+SOL-006365;2026-09-19 11:24:00;2026-09-21 04:28:02;Suprimentos;Reposição de estoque;Média;Concluída;USR-0057;ANL-011;24;24,0;2026-09-20 11:24:00;Telefone;
+SOL-006400;2026-09-22 09:07:00;2026-09-25 04:55:47;Financeiro;Ajuste de faturamento;Baixa;Concluída;USR-0021;ANL-004;72;90,0;2026-09-26 03:07:00;E-mail;
+SOL-006674;2026-10-02 08:14:00;2026-10-03 10:18:51;Financeiro;Conciliação de pagamento;Baixa;Concluída;USR-0006;ANL-006;48;60,0;2026-10-04 20:14:00;Sistema;
+SOL-006685;2026-10-02 11:36:00;2026-09-30 14:36:00;Suprimentos;Cadastro de fornecedor;Alta;Concluída;USR-0062;ANL-010;96;72,0;2026-10-05 11:36:00;Sistema;
+SOL-006726;2026-10-05 14:16:00;2026-10-07 01:56:28;Financeiro;Conciliação de pagamento;Baixa;Concluída;USR-0006;ANL-004;48;60,0;2026-10-08 02:16:00;Sistema;
+SOL-006729;2026-10-05 15:08:00;2026-10-06 08:14:13;Gestão de Ativos;Manutenção corretiva;Média;Concluída;USR-0278;ANL-041;48;48,0;2026-10-07 15:08:00;Telefone;Dependência de fornecedor externo
+SOL-006744;2026-10-06 08:36:00;2026-10-07 13:51:50;Administrativo;Solicitação de material;Baixa;Concluída;USR-0162;ANL-027;72;90,0;2026-10-10 02:36:00;E-mail;
+SOL-006752;2026-10-06 12:51:00;2026-10-14 01:55:12;Administrativo;Reembolso de despesa;Baixa;Concluída;USR-0181;ANL-026;96;120,0;2026-10-11 12:51:00;Planilha;
+SOL-006754;2026-10-06 13:22:00;2026-10-08 02:08:15;Financeiro;Conciliação de pagamento;Crítica;Concluída;USR-0015;ANL-006;48;24,0;2026-10-07 13:22:00;E-mail;
+SOL-006783;2026-10-07 10:40:00;2026-10-09 19:32:01;Suprimentos;Reposição de estoque;Baixa;Concluída;USR-0065;ANL-009;24;30,0;2026-10-08 16:40:00;Telefone;
+SOL-006790;2026-10-07 13:17:00;2026-10-09 05:09:44;Administrativo;Solicitação de material;Baixa;Concluída;USR-0192;ANL-030;72;90,0;2026-10-11 07:17:00;E-mail;
+SOL-006817;2026-10-08 14:08:00;2026-10-09 17:10:03;Administrativo;Solicitação de material;Média;Concluída;USR-0168;ANL-027;72;72,0;2026-10-11 14:08:00;Sistema;
+SOL-006852;2026-10-09 15:56:00;2026-10-09 22:54:44;Financeiro;Emissão de nota fiscal;Alta;Concluída;USR-0015;ANL-004;24;18,0;2026-10-10 09:56:00;Planilha;
+SOL-006985;2026-10-15 10:04:00;2026-10-15 14:24:47;Operações;Registro de pesagem;Média;Concluída;;ANL-018;8;8,0;2026-10-15 18:04:00;E-mail;
+SOL-007077;2026-10-19 16:23:00;2026-10-19 19:00:27;Operações;Registro de pesagem;Média;Concluída;USR-0086;ANL-018;8;8,0;2026-10-20 00:23:00;E-mail;
+SOL-007083;2026-10-20 08:34:00;2026-10-22 11:44:00;Gestão de Ativos;Manutenção corretiva;Média;Concluída;USR-0244;ANL-040;48;48,0;2026-10-22 08:34:00;Sistema;
+SOL-007101;2026-10-20 14:06:00;2026-10-20 22:41:09;Financeiro;Emissão de nota fiscal;Alta;Concluída;USR-0008;ANL-004;24;18,0;2026-10-21 08:06:00;E-mail;
+SOL-007127;2026-10-21 09:17:00;2026-10-25 18:03:12;Suprimentos;Cotação de fornecedor;Média;Concluída;USR-0064;ANL-007;72;72,0;2026-10-24 09:17:00;Sistema;
+SOL-007149;2026-10-21 15:45:00;2026-10-26 00:57:59;Operações;Revisão de procedimento;Baixa;Concluída;USR-0090;ANL-018;120;150,0;2026-10-27 21:45:00;Sistema;Solicitação encaminhada a outra área
+SOL-007262;2026-10-27 10:52:00;2026-10-27 22:14:32;Financeiro;Emissão de nota fiscal;Média;Concluída;USR-0023;ANL-002;24;24,0;2026-10-28 10:52:00;Sistema;
+SOL-007263;2026-10-27 11:06:00;2026-10-27 13:59:36;Operações;Correção de apontamento;Alta;Concluída;USR-0094;ANL-014;24;18,0;2026-10-28 05:06:00;Sistema;Urgência informada por telefone
+SOL-007325;2026-10-29 09:07:00;2026-11-09 01:55:46;Gestão de Ativos;Baixa de ativo;Média;Concluída;USR-0270;ANL-039;168;168,0;2026-11-05 09:07:00;E-mail;
+SOL-007486;2026-11-04 13:14:00;2026-11-04 17:12:21;Operações;Registro de pesagem;Média;Concluída;USR-0103;ANL-018;8;8,0;2026-11-04 21:14:00;Sistema;
+SOL-007504;2026-11-04 17:11:00;2026-11-05 04:31:01;Tecnologia;Acesso a sistema;Baixa;Concluída;USR-0206;ANL-035;8;10,0;2026-11-05 03:11:00;Sistema;
+SOL-007674;2026-11-12 10:31:00;2026-11-13 02:10:25;Operações;Liberação de carga;Média;Concluída;USR-0110;ANL-017;12;12,0;2026-11-12 22:31:00;Sistema;
+SOL-007679;2026-11-12 12:38:00;2026-11-14 18:27:25;Suprimentos;Cotação de fornecedor;Baixa;Concluída;USR-0051;ANL-011;72;90,0;2026-11-16 06:38:00;Sistema;
+SOL-007727;2026-11-13 17:21:00;2026-11-14 11:33:23;Logística;Agendamento de transporte;Crítica;Concluída;USR-0141;ANL-020;24;12,0;2026-11-14 05:21:00;E-mail;
+SOL-007769;2026-11-17 09:24:00;2026-11-17 18:10:46;Operações;Correção de apontamento;Média;Concluída;USR-0083;ANL-016;24;24,0;2026-11-18 09:24:00;E-mail;
+SOL-007801;2026-11-18 12:39:00;2026-11-20 16:12:47;LOGÍSTICA;Roteirização;Baixa;Concluída;USR-0129;ANL-022;48;60,0;2026-11-21 00:39:00;Planilha;
+SOL-007863;2026-11-20 10:20:00;2026-11-21 01:44:29;Gestão de Ativos;Manutenção corretiva;Alta;Concluída;USR-0275;ANL-038;48;36,0;2026-11-21 22:20:00;Planilha;
+SOL-007897;2026-11-23 09:38:00;2026-11-24 06:39:06;Financeiro;Emissão de nota fiscal;Crítica;Concluída;USR-0017;ANL-003;24;12,0;2026-11-23 21:38:00;E-mail;
+SOL-007957;2026-11-24 13:49:00;2026-11-24 17:59:18;Logística;Agendamento de transporte;Média;Concluída;USR-0124;ANL-019;24;24,0;2026-11-25 13:49:00;Sistema;
+SOL-008057;2026-05-04 15:20:00;2026-05-12 11:35:38;Financeiro;Ajuste de faturamento;Média;Concluída;USR-0018;ANL-003;72;72,0;2026-05-07 15:20:00;Sistema;
