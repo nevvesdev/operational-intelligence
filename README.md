@@ -25,7 +25,7 @@ Este projeto simula esse cenário na **Nexus Serviços Corporativos**, empresa f
 | Fonte de dados | CSV, Excel, dados sintéticos | Base operacional fictícia |
 | Preparação | Python + Pandas | Limpeza, validação, transformação, automação |
 | Análise | SQL + Databricks | Consultas, modelagem, agregações, indicadores |
-| Visualização | Excel, Looker Studio | Dashboard, KPIs, SLAs |
+| Visualização | Excel, Data Studio | Dashboard, KPIs, SLAs |
 | Inteligência | IA generativa | Interpretação, insights, recomendações |
 | Governança | GitHub | Documentação, versionamento, evolução |
 
@@ -38,9 +38,15 @@ Este projeto simula esse cenário na **Nexus Serviços Corporativos**, empresa f
 | 2 | Qualidade e tratamento dos dados | Concluída |
 | 3 | Modelagem e consultas analíticas | Concluída |
 | 4 | Indicadores operacionais | Concluída |
-| 5 | Dashboard gerencial | Em andamento |
+| 5 | Dashboard gerencial | Concluída |
 | 6 | Automação de relatórios | Pendente |
 | 7 | Camada de inteligência artificial | Pendente |
+
+## Dashboard
+
+Painel gerencial em três páginas: visão geral de SLA, semáforo por departamento com ranking de gargalos, e evolução mensal com resumo da qualidade dos dados. Detalhes em [docs/dashboard.md](docs/dashboard.md).
+
+![Visão geral do dashboard](docs/img/dashboard-visao-geral.png)
 
 ## Documentação
 
@@ -50,6 +56,7 @@ Este projeto simula esse cenário na **Nexus Serviços Corporativos**, empresa f
 - [Geração da base sintética](docs/geracao-da-base.md)
 - [Qualidade e tratamento dos dados](docs/qualidade-de-dados.md)
 - [Modelagem e consultas analíticas](docs/modelagem-e-consultas.md)
+- [Dashboard gerencial](docs/dashboard.md)
 
 ## Como executar
 
